@@ -1,0 +1,9 @@
+﻿qiskit
+qiskit-aer
+matplotlib
+pylatexenc
+numpy
+pandas
+jupyter
+nbconvert
+ipykernel

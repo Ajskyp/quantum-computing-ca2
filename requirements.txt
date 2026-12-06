@@ -1,2 +1,10 @@
-�+$�ڢ�H������i��e��r��^��ܞ�ʖ�u�#���z��r��z�b�)�w�
+qiskit
+qiskit-aer
+matplotlib
+pylatexenc
 sympy
+numpy
+pandas
+jupyter
+nbconvert
+ipykernel
